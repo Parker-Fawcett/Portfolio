@@ -8,7 +8,8 @@ export const site = {
   email: 'Parkerscottfawcett@gmail.com',
   tagline: 'AI researcher and builder',
   description:
-    'Parker Fawcett is an AI researcher and builder. He studies how AI systems fail, publishes the results, and builds products, agents and open-source tools with them. AI Skills Engineer at CHG Healthcare and CEO of Skora.',
+    'Parker Fawcett is an AI engineer at CHG Healthcare, the creator of Rebuild Dossier, and a founder of Skora. His research tests whether software rebuilt by coding agents behaves like the original.',
+  resumePath: '/resume.pdf?v=3',
   ogImage: '/images/og.jpg?v=2',
   built: new Date().toISOString().slice(0, 10),
 }
@@ -43,7 +44,7 @@ export const papers = [
     title: 'Rebuild Dossier: Mechanically-Enforced Specs for Agentic App Rebuilds, and What Model-Tier Failures Reveal',
     short: 'Rebuild Dossier: Mechanically-Enforced Specs for Agentic App Rebuilds',
     summary:
-      'Rebuild Dossier is an open-source MCP server that extracts interface contracts and tests from an existing Express or Next.js application. It packages them for a fresh coding agent and adds hooks that enforce parts of the rebuild workflow. The tool produces a spec and evaluation material and the agent does the rebuild. The paper reports the runs that worked and the ones that failed.',
+      'Rebuild Dossier is an open-source MCP server that extracts interface contracts from an existing Express or Next.js application. It prepares specifications and tests for a coding agent to use during a rebuild. The arXiv report documents early experiments, with corrections at the top of version 4.',
     links: [
       { label: 'Read on arXiv', href: 'https://arxiv.org/abs/2608.23616' },
       { label: 'Code and evidence', href: 'https://github.com/Parker-Fawcett/rebuild-dossier' },
@@ -54,27 +55,30 @@ export const papers = [
   {
     id: 'R.002',
     blurb:
-      'When one pipeline writes both the spec and the acceptance tests, they share a blind spot. A do-nothing stub passed every generated test across 30 frozen rebuilds. The paper proposes a three-step audit to run before trusting a green rebuild.',
+      'A study of 30 frozen rebuilds examines what generated tests miss. In a separate control, a constant-response implementation passed all 32 test files and matched 0 of 77 behavioral checks.',
     status: 'Under review at ICSE 2027 SEIP',
     field: 'Software engineering, agentic systems',
     year: '2026',
     title: 'Rebuild Dossier: Shared Blind Spots in Co-Generated Specifications and Acceptance Tests for Agent Rebuilds',
     short: 'Shared Blind Spots in Co-Generated Specifications and Acceptance Tests',
     summary:
-      'A separate paper on the same tool, submitted to the Software Engineering in Practice track of ICSE 2027. When one pipeline derives both a rebuild’s specification and its acceptance tests from the same extraction, the two can share a blind spot. In a pre-registered study of 30 frozen rebuilds, a do-nothing stub passed every generated visible and held-out test. A requirements oracle frozen before scoring, plus 59 checks written independently by an external researcher, showed the weaker-model rebuilds answering every authentication-rejection check incorrectly. The paper proposes a three-step audit to run before trusting a green rebuild.',
-    links: [{ label: 'Code and evidence', href: 'https://github.com/Parker-Fawcett/rebuild-dossier' }],
+      'This revised study was submitted to the Software Engineering in Practice track of ICSE 2027. It evaluates 30 frozen application rebuilds and examines how specifications and tests derived from the same source can miss the same requirements. In a separate control on one application, a constant-response implementation passed 20 visible and 12 held-out test files and matched 0 of 77 separate behavioral checks.',
+    links: [
+      { label: 'Code and evidence', href: 'https://github.com/Parker-Fawcett/rebuild-dossier' },
+      { label: 'Control results', href: 'https://github.com/Parker-Fawcett/rebuild-dossier/tree/main/evidence/baselines/constant-200' },
+    ],
   },
   {
     id: 'R.003',
     blurb:
-      'A model’s accuracy score barely moved (0.553 to 0.551), yet 61.1% of the stocks it picked changed. An audit of how a stable metric can sit on top of unstable decisions.',
+      'After correcting validation leakage, test AUC changed from 0.553 to 0.551 while the stock selections had a mean Jaccard overlap of 0.389.',
     status: 'Under review at the Journal of Financial Data Science',
     field: 'Quantitative finance, machine learning',
     year: '2026',
     title: 'When AUC Survives but Portfolios Do Not: Leakage-Repair Effects on Predictive-Metric Stability versus Investment-Decision Stability in a Cross-Sectional Equity Classifier',
     short: 'When AUC Survives but Portfolios Do Not',
     summary:
-      'An audit of a tree classifier that ranks 99 U.S. small-cap stocks by their probability of beating a market benchmark. Repairing a validation-label leak left test AUC nearly unchanged (0.553 to 0.551) but replaced most of the selected portfolio (mean Jaccard overlap 0.389). Three variants that each change one factor, including a switch to logistic regression, reproduce the pattern, and the size of the gap depends on the model. A machine-learning-only portfolio does not beat a frozen momentum benchmark under corrected accounting. The paper does not claim a trading strategy. The stock list uses current constituents, so returns are provisional. The SSRN preprint is an earlier version of this paper.',
+      'An audit of a tree classifier that ranks 99 U.S. small-cap stocks by their probability of beating a market benchmark. Repairing a validation-label leak left test AUC nearly unchanged (0.553 to 0.551). On average, the two selections shared 38.9% of the names that appeared in either list, measured by Jaccard overlap. Three variants that each change one factor, including a switch to logistic regression, reproduce the pattern, and the size of the gap depends on the model. A machine-learning-only portfolio underperformed a frozen momentum benchmark under corrected accounting. The stock list uses current constituents, so returns are provisional. The SSRN preprint is an earlier version of this paper.',
     links: [
       { label: 'Earlier version on SSRN', href: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7468682' },
       { label: 'Code and evidence', href: 'https://github.com/Parker-Fawcett/Stock' },
@@ -108,13 +112,13 @@ export const projects = [
     name: 'Skora',
     kind: 'College admissions platform',
     year: '2025 to present',
-    status: 'Early stage, in counselor pilots',
+    status: 'Live, with counselor pilots',
     image: '/images/skora.webp',
     alt: 'Skora admissions platform screenshot',
     w: 800,
     h: 500,
     summary:
-      'Students see their estimated chances at each college, get matched to schools and get feedback on essays. Counselors manage their students and offer Skora under their own brand. College facts come from College Scorecard and IPEDS data. Essay feedback is drafted by AI and reviewed by a counselor. I am the CEO.',
+      'I built Skora for students planning where to apply and counselors managing their students. It combines college matching, essay feedback, and counselor workspaces. College facts come from College Scorecard and IPEDS. Feedback from more than five counselor pilots shaped early development.',
     links: [{ label: 'skoraadmit.com', href: 'https://skoraadmit.com' }],
   },
   {
@@ -211,17 +215,17 @@ export const contributions = [
 ]
 
 export const talks = {
-  upcoming: [
+  upcoming: [],
+  past: [
     {
       date: '2026-11-19',
       when: 'November 19, 2026',
-      title: 'Lightning talk: how easier AI-enabled building changes the development of professional judgment',
+      title: 'If Everyone Can Build, What Makes an Expert?',
       event: 'University of Utah Student-Led AI Symposium',
       place: 'Gould Auditorium, Salt Lake City, session on AI and the Future of Work',
-      note: 'Five minutes on why building has become easier, why judgment still takes real-world feedback, and what that means for how beginners learn.',
+      note: 'A lightning talk on how AI changes what beginners can build and why professional judgment still takes feedback from real work.',
+      link: { label: 'University of Utah recap', href: 'https://ai.utah.edu/blog/posts/2026/second-annual-student-ai-symposium.php' },
     },
-  ],
-  past: [
     {
       date: '2026-10-27',
       when: 'October 27, 2026',
@@ -242,13 +246,13 @@ export const talks = {
 
 export const timeline = [
   {
-    when: 'June 2026 to present',
-    role: 'AI Skills Engineer',
+    when: 'October 2026 to present',
+    role: 'AI Engineer',
     org: 'CHG Healthcare, Enterprise Data & AI',
-    text: 'Builds AI-assisted automation and agent tooling. Work includes a CareerMD lead pipeline (web extraction, multi-source enrichment, validation, duplicate detection and dry-run checks before any Salesforce write), Python and SQL workflows on Snowflake, and shared infrastructure for reusable agent instructions. Moved into the role from a summer internship.',
+    text: 'Moved from a summer internship into a year-round engineering role. Helped move shared Claude Code skills from copied files to a plugin marketplace where repositories can opt into updates. Built a recruiting workflow that checks records against Salesforce, routes uncertain matches for review, and exports files for campaign staff. Wrote the runbook a colleague used to run a later build.',
   },
   {
-    when: 'Summer 2026',
+    when: 'Started June 2026',
     role: 'Corporate Strategy & Operations Intern',
     org: 'CHG Healthcare',
     text: 'Analyzed operations and cross-department workflows and helped turn vague operational problems into structured data and automation work.',
@@ -261,7 +265,7 @@ export const timeline = [
   },
   {
     when: '2025 to present',
-    role: 'CEO',
+    role: 'Founder and product developer',
     org: 'Skora',
     text: 'Admissions platform for students and counselors. See [Projects](/projects/).',
   },
@@ -294,16 +298,16 @@ export const timeline = [
 export const now = [
   'The ICSE 2027 submission and a finance paper on model evaluation (Journal of Financial Data Science) are under review.',
   'Extending the rebuild study from one application to several, with independent behavioral checks and explicit false-positive and false-negative counts. This is in progress and has no results yet.',
-  'Giving a lightning talk at the University of Utah AI symposium on November 19.',
+  'Using feedback from counselor pilots to develop [Skora](/projects/#skora).',
   'Writing *Experience Without Permission*, a book about how AI changes the way beginners become experts.',
 ]
 
 export const bios = {
   short:
-    'Parker Fawcett is an AI researcher and builder in Utah. He studies how AI systems fail, publishes the results, and builds products, agents and open-source tools with them. He is an AI Skills Engineer at CHG Healthcare, the CEO of the college admissions platform Skora, and the author of the Rebuild Dossier papers on [coding-agent verification](https://arxiv.org/abs/2608.23616) and a paper on [machine-learning evaluation in finance](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7468682). He is a high school student in Utah.',
+    'Parker Fawcett is an AI engineer at CHG Healthcare and an independent researcher in Utah. He created [Rebuild Dossier](https://github.com/Parker-Fawcett/rebuild-dossier) to study how coding agents rebuild software, founded the college admissions platform Skora, and spoke at the University of Utah Student AI Symposium.',
   long: [
-    'Parker Fawcett is an AI researcher and builder in Utah. He is in high school, with concurrent enrollment at the Jordan Applied Technology Center and Salt Lake Community College. At CHG Healthcare he works in Enterprise Data & AI on AI-assisted automation and agent tooling, a role he moved into after a summer internship.',
+    'Parker Fawcett builds agent tooling and workflow automation as an AI engineer in CHG Healthcare’s Enterprise Data & AI team. He joined CHG as a summer intern in June 2026 and became a year-round contractor in October. He attends high school in Utah and takes courses through the Jordan Applied Technology Center and Salt Lake Community College.',
     'His research asks how to tell whether a coding agent built the software it was asked to build. Rebuild Dossier is an open-source MCP server that extracts an existing app’s interface contracts and produces a test-backed spec for an agent to rebuild from. His 2026 arXiv preprint reports the successful and failed evaluations of that process, and a second paper on the same tool is under review at ICSE 2027. A separate 2026 finance paper, under review at the Journal of Financial Data Science, *When AUC Survives but Portfolios Do Not*, shows how a standard accuracy metric can barely move while a model’s actual stock picks change.',
-    'He is the CEO of Skora, a college admissions platform, and builds other products under his holding company, Fawcett Capital LLC. He founded Code Elevation, a youth coding competition sponsored by CHG Healthcare and Pluralsight, and is writing a book, *Experience Without Permission*, about how AI is changing the way beginners become experts.',
+    'He builds Skora, a college admissions platform developed with feedback from counselor pilots, and other products under Fawcett Capital LLC. He founded Code Elevation, a youth coding competition sponsored by CHG Healthcare and Pluralsight. His [University of Utah symposium talk](/speaking/) covered how AI changes the way beginners develop expertise.',
   ],
 }
