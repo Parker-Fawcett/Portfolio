@@ -208,11 +208,26 @@ export const repos = [
   { name: 'Totally-Normal', href: 'https://github.com/Parker-Fawcett/Totally-Normal', text: 'A website generated from a Whitespace program, so the source file has no visible characters.' },
 ]
 
-export const contributions = [
-  { title: 'Clamp OpenAI Responses max_output_tokens to model capacity', href: 'https://github.com/openclaw/openclaw/pull/128282' },
-  { title: 'Preserve tool-result boundary whitespace for Mistral and Ollama', href: 'https://github.com/openclaw/openclaw/pull/128266' },
-  { title: 'Route Telegram commentary through one frozen progress owner', href: 'https://github.com/openclaw/openclaw/pull/128259' },
-]
+export const contributions = {
+  intro: 'Three merged fixes to [OpenClaw](https://github.com/openclaw/openclaw), an open-source agent framework.',
+  merged: [
+    { title: 'Clamp OpenAI Responses max_output_tokens to the limit the model actually accepts', href: 'https://github.com/openclaw/openclaw/pull/128282', when: 'October 2026' },
+    { title: 'Route Telegram progress updates through a single owner', href: 'https://github.com/openclaw/openclaw/pull/128259', when: 'August 2026' },
+    { title: 'Preserve whitespace at tool-result boundaries for Mistral and Ollama', href: 'https://github.com/openclaw/openclaw/pull/128266', when: 'August 2026' },
+  ],
+  reportedIntro:
+    'I also reported three upstream bugs with reproductions and proposed fixes. None of those patches are merged yet.',
+  reported: [
+    { title: 'ChatAnthropic drops stop_reason, stop_sequence and model_name when stream_usage is off', href: 'https://github.com/langchain-ai/langchain/issues/39713', repo: 'LangChain' },
+    { title: 'Recursive tool output schemas publish no root type, which breaks every legacy client', href: 'https://github.com/modelcontextprotocol/python-sdk/issues/3337', repo: 'MCP Python SDK' },
+    { title: 'Three MCP servers import zod at runtime without declaring it', href: 'https://github.com/modelcontextprotocol/servers/issues/4288', repo: 'MCP servers' },
+  ],
+  listed: {
+    text: 'Rebuild Dossier is also listed in',
+    label: 'awesome-mcp-servers',
+    href: 'https://github.com/punkpeye/awesome-mcp-servers',
+  },
+}
 
 export const talks = {
   upcoming: [],
