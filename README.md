@@ -9,7 +9,7 @@ npm run build   # write dist/
 
 ## Where things live
 
-- `content/data.mjs`: site info, papers, projects, talks, timeline, bios. Edit text here.
+- `content/data.mjs`: site info, papers (with the ICSE citation), projects, media coverage, service, engineering case studies, talks, timeline, bios. Edit text here.
 - `content/writing/*.html`: one file per post. Front matter (title, description, deck, date, category, read) then the body. Put `<!--sources-->` before the source list.
 - `lib/pages.mjs`: page templates. `lib/layout.mjs`: head, header, footer, JSON-LD.
 - `src/site.css`: all styles. Light and dark follow the system setting.

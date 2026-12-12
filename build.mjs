@@ -36,7 +36,7 @@ writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${si
 
 writeFileSync(
   join(OUT, 'feed.xml'),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>\n<title>${site.name}</title>\n<link>${site.url}/writing/</link>\n<description>Field notes on building software and checking whether it works.</description>\n<language>en-us</language>\n<atom:link href="${site.url}/feed.xml" rel="self" type="application/rss+xml"/>\n${posts
+  `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>\n<title>${site.name}</title>\n<link>${site.url}/writing/</link>\n<description>Field notes and essays on building software with agents and checking whether it works.</description>\n<language>en-us</language>\n<atom:link href="${site.url}/feed.xml" rel="self" type="application/rss+xml"/>\n${posts
     .map(
       (p) =>
         `<item><title>${esc(p.title)}</title><link>${site.url}/writing/${p.slug}/</link><guid isPermaLink="true">${site.url}/writing/${p.slug}/</guid><pubDate>${rfc822(p.date)}</pubDate><description>${esc(p.description)}</description></item>`,
@@ -50,7 +50,7 @@ writeFileSync(
     .map((p) => `- [${p.title}](${p.links[0].href}): ${p.status}. ${plain(p.blurb)}`)
     .join('\n')}\n\n## Writing\n${posts.map((p) => `- [${p.title}](${site.url}/writing/${p.slug}/): ${p.description}`).join('\n')}\n\n## Projects\n${projects
     .map((p) => `- ${p.name} (${p.status}): ${p.summary}`)
-    .join('\n')}\n\n## Pages\n- [About](${site.url}/about/)\n- [Speaking](${site.url}/speaking/)\n- [Press kit](${site.url}/press/)\n- [Contact](mailto:${site.email})\n`,
+    .join('\n')}\n\n## Pages\n- [About](${site.url}/about/)\n- [Engineering](${site.url}/engineering/)\n- [Professional service](${site.url}/service/)\n- [Media](${site.url}/media/)\n- [Speaking](${site.url}/speaking/)\n- [Press kit](${site.url}/press/)\n- [Contact](mailto:${site.email})\n`,
 )
 
 console.log(`built ${pages.length} pages to ${OUT}/`)

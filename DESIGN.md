@@ -4,7 +4,7 @@ Goal: a content-first personal site that reads as one person's body of work, wit
 
 ## Structure
 
-Home, Research, Writing, Projects, Speaking, About, plus a Press kit linked from the footer. Every page is real HTML with its own title, description, canonical URL and structured data.
+Home, Research, Engineering, Projects, Speaking, Service, Media, Writing and About, plus a Press kit linked from the footer. Every page is real HTML with its own title, description, canonical URL and structured data.
 
 ## Visual rules
 
@@ -18,4 +18,6 @@ Home, Research, Writing, Projects, Speaking, About, plus a Press kit linked from
 
 - A status chip marks every paper and project. Submitted work is never written as accepted.
 - A number appears next to its source and date.
-- Keep personal details to what a reader needs: no phone number, school name, GPA or age-related legal terms.
+- Keep personal details to what a reader needs: no phone number, GPA or age-related legal terms. Age appears as a number only (`site.age` in `content/data.mjs`); update it on each birthday.
+- Publish only what is verifiable. Do not link private mailbox messages, list pending coverage or unconfirmed awards, and do not publish internal CHG details beyond the sanitized Engineering case studies.
+- Label research, professional service and invitations separately. A conference acceptance is never called an award.

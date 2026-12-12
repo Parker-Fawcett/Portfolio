@@ -1,0 +1,33 @@
+---
+title: My First Peer-Reviewed Paper at 17
+description: My sole-author paper on shared blind spots in agent rebuilds was accepted to the ICSE 2027 Software Engineering in Practice track. What it claims, what it does not, and what comes next.
+deck: On December 11, 2026, ICSE 2027 accepted my paper. Here is what it says, what it does not say, and how it differs from my earlier preprint.
+date: 2026-12-12
+category: Research
+read: 3
+---
+<p>On December 11, 2026, the Software Engineering in Practice (SEIP) track of the IEEE/ACM International Conference on Software Engineering accepted my paper, <em>Shared Blind Spots in Co-Generated Specifications and Acceptance Tests for Agent Rebuilds</em>. I am the sole author, and I was 17 when it was accepted.</p>
+
+<h2 id="numbers">The acceptance in numbers</h2>
+<p>According to the track's acceptance notification, SEIP received 336 valid submissions and accepted 140, a 41.7% acceptance rate. The conference takes place in Dublin, Ireland, from April 25 to May 1, 2027. The proceedings link and DOI do not exist yet, so I have not linked them. I will add them to the <a href="/research/">Research</a> page when they do.</p>
+
+<h2 id="claim">What the paper claims</h2>
+<p>A coding agent can rebuild an application until its generated tests pass. If the same pipeline writes the specification and the tests, they can miss the same requirements, so a green run says less than it appears to. The paper evaluates 30 frozen rebuilds of one application, checks them with independent behavioral verification, and uses a three-step audit to find what the generated suite never tested.</p>
+<p>The clearest single demonstration is a control. A constant-response implementation passed all 32 test files, 20 visible and 12 held-out, and matched 0 of 77 separate behavioral checks. The <a href="https://github.com/Parker-Fawcett/rebuild-dossier/tree/main/evidence/baselines/constant-200" rel="noopener">control results</a> are public so anyone can rerun them.</p>
+
+<h2 id="limits">What it does not claim</h2>
+<ul>
+  <li>It is one application. The result is a limit of the generated suite in that setting, not a failure rate for coding agents.</li>
+  <li>The behavioral checks were written by me. Extending the study to several applications, with explicit false-positive and false-negative counts, is in progress and has no results yet.</li>
+  <li>Acceptance is not proof the findings generalize. It means reviewers found the study sound enough and relevant enough to present.</li>
+</ul>
+
+<h2 id="preprint">How it differs from the arXiv preprint</h2>
+<p>My earlier <a href="https://arxiv.org/abs/2608.23616" rel="noopener">arXiv report</a> describes Rebuild Dossier and its first experiments. It has not been peer reviewed. The ICSE paper is a separate, later study built on that tool. My finance paper is a third and unrelated piece of work, and it is still under review. So the honest count is one accepted peer-reviewed conference paper and two public preprints.</p>
+<!--sources-->
+<p>Everything cited here is public.</p>
+<ul>
+  <li><a href="https://conf.researchr.org/track/icse-2027/icse-2027-seip">ICSE 2027 SEIP track ↗</a></li>
+  <li><a href="https://github.com/Parker-Fawcett/rebuild-dossier">Rebuild Dossier code and evidence ↗</a></li>
+  <li><a href="https://arxiv.org/abs/2608.23616">Rebuild Dossier on arXiv ↗</a></li>
+</ul>
