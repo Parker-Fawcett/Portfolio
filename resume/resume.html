@@ -9,21 +9,24 @@
 <meta charset="utf-8">
 <title>Parker Fawcett - Resume</title>
 <style>
-  @page { size: Letter; margin: 0.52in 0.6in; }
+  @page { size: Letter; margin: 0.5in 0.6in; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 10.5pt; line-height: 1.3; color: #1a1c20; }
-  h1 { font-size: 23pt; font-weight: 600; letter-spacing: -0.02em; line-height: 1.05; }
-  .contact { margin-top: 5px; font-size: 8.8pt; color: #46494f; }
+  body { font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 10pt; line-height: 1.28; color: #1a1c20; }
+  h1 { font-size: 22pt; font-weight: 600; letter-spacing: -0.02em; line-height: 1.05; }
+  .contact { margin-top: 5px; font-size: 8.6pt; color: #46494f; }
   .contact span + span::before { content: " | "; color: #687079; }
-  .summary { margin-top: 9px; }
-  h2 { margin-top: 13px; padding-bottom: 2px; border-bottom: 1px solid #1a1c20; font-size: 9pt; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #1f44c8; }
-  .role { margin-top: 7px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .summary { margin-top: 8px; }
+  h2 { margin-top: 11px; padding-bottom: 2px; border-bottom: 1px solid #1a1c20; font-size: 8.6pt; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #1f44c8; }
+  .role { margin-top: 6px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .role b { font-weight: 600; }
-  .role .when { font-size: 9pt; color: #46494f; white-space: nowrap; }
-  ul { margin: 4px 0 0 15px; }
-  li { margin-top: 3px; padding-left: 1px; }
-  .skills { margin-top: 5px; }
-  a { color: #1f44c8; }
+  .role .when { font-size: 8.6pt; color: #46494f; white-space: nowrap; }
+  .entry { margin-top: 5px; }
+  .entry b { font-weight: 600; }
+  .entry em { font-style: italic; }
+  ul { margin: 3px 0 0 15px; }
+  li { margin-top: 2px; padding-left: 1px; }
+  .skills { margin-top: 4px; }
+  a { color: #1f44c8; text-decoration: none; }
 </style>
 </head>
 <body>
@@ -34,41 +37,49 @@
     <span><a href="https://www.parkerfawcett.com/">parkerfawcett.com</a></span>
     <span><a href="https://github.com/Parker-Fawcett">github.com/Parker-Fawcett</a></span>
   </p>
-  <p class="summary">AI engineer at CHG Healthcare and independent researcher studying how to evaluate AI-generated software.</p>
+  <p class="summary">AI engineer at CHG Healthcare and independent software engineering researcher. Sole author of a paper accepted to the ICSE 2027 Software Engineering in Practice track.</p>
 
-  <h2>Research and Open Source</h2>
-  <p class="role"><b>Rebuild Dossier, Independent Researcher and Developer</b><span class="when">2026 - Present</span></p>
+  <h2>Research</h2>
+  <p class="role"><b>Accepted paper, IEEE/ACM ICSE 2027, SEIP track</b><span class="when">Accepted Dec 2026</span></p>
+  <p class="entry"><em>Shared Blind Spots in Co-Generated Specifications and Acceptance Tests for Agent Rebuilds.</em> Sole author. Evaluated 30 frozen application rebuilds and showed how a specification and a test suite produced from the same source can miss the same requirements. Dublin, April 2027.</p>
+  <p class="role"><b>Rebuild Dossier, independent researcher and developer</b><span class="when">2026 - Present</span></p>
   <ul>
     <li>Built an <a href="https://github.com/Parker-Fawcett/rebuild-dossier">open-source MCP tool</a> that extracts application interfaces and generates specifications and tests for coding-agent rebuilds.</li>
-    <li>Designed a study of 30 frozen application rebuilds to assess how well tests captured intended behavior.</li>
-    <li>Built a separate control on one application. It passed all 32 visible and held-out test files and matched 0 of 77 behavioral checks.</li>
+    <li>Reported early experiments in an <a href="https://arxiv.org/abs/2608.23616">arXiv preprint</a>. Built a separate control that passed 32 visible and held-out test files and matched 0 of 77 behavioral checks.</li>
+    <li>Finance paper <em>When AUC Survives but Portfolios Do Not</em> under review at the Journal of Financial Data Science. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7468682">SSRN preprint</a>.</li>
   </ul>
 
-  <h2>Experience</h2>
-  <p class="role"><b>CHG Healthcare, AI Engineer</b><span class="when">Joined June 2026</span></p>
+  <h2>Engineering Experience</h2>
+  <p class="role"><b>CHG Healthcare, AI Engineer (previously intern)</b><span class="when">Jun 2026 - Present</span></p>
   <ul>
-    <li>Moved from a summer internship into a year-round AI engineering role in October 2026.</li>
-    <li>Helped migrate shared Claude Code skills from copied files to a plugin marketplace so repositories could choose which skills to install and update.</li>
-    <li>Built a recruiting workflow with Claude Code and n8n that compares records with Salesforce and exports files for campaign staff. Matching rules cut the manual review queue.</li>
-    <li>Wrote separate checks that caught matching and location errors. Prepared a runbook and package that a colleague used to run a build independently.</li>
+    <li>Developed a Claude Code skills platform, authoring about 59 pull requests as it moved from copied files to a plugin marketplace. Fourteen repositories carry project configurations with CI validation.</li>
+    <li>Built a recruiting research pipeline with Claude Code and n8n for about 25 career fairs and campaigns. Matching rules reduced the manual review queue by about 94%, from 12,200 candidate pairs to 689.</li>
+    <li>Built independent checks that found matching and location errors. Prepared a runbook and package that a colleague used to run a later build without me.</li>
+    <li>Built contract extraction with structured output and human review of low-confidence fields.</li>
   </ul>
 
-  <p class="role"><b>Skora Admit, Founder and Product Developer</b><span class="when">Live</span></p>
+  <p class="role"><b>Skora Admit, founder and product developer</b><span class="when">2025 - Present</span></p>
   <ul>
-    <li>Built a <a href="https://skoraadmit.com/">college planning platform</a> with school matching, essay feedback, and counselor workspaces. Integrated College Scorecard and IPEDS data.</li>
+    <li>Built a <a href="https://skoraadmit.com/">college planning platform</a> with school matching, essay feedback and counselor workspaces. Integrated College Scorecard and IPEDS data.</li>
     <li>Used feedback from more than five counselor pilots to shape early development.</li>
   </ul>
 
-  <h2>Publications and Speaking</h2>
+  <h2>Professional Service</h2>
   <ul>
-    <li>Rebuild Dossier, <a href="https://arxiv.org/abs/2608.23616">arXiv preprint</a>. Revised paper submitted to ICSE 2027 SEIP.</li>
-    <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7468682">When AUC Survives but Portfolios Do Not</a>, SSRN working paper on how evaluation choices affect model scores and stock selections.</li>
-    <li><a href="https://ai.utah.edu/blog/posts/2026/second-annual-student-ai-symposium.php">If Everyone Can Build, What Makes an Expert?</a> University of Utah Student AI Symposium, November 2026.</li>
+    <li><b>MIT Solve, solution reviewer</b> (Nov - Dec 2026). Completed 15 application evaluations for the 2027 Global Challenges.</li>
+    <li><b>Tsai CITY Mentor Network at Yale</b> (Nov 2026 - Present). Available to support student technical entrepreneurship and software development.</li>
+    <li><b>Code Elevation, founder and executive director</b> (2025 - 2026). Youth coding competition with CHG Healthcare and Pluralsight as sponsors, 30+ participants and a $1,650 prize pool.</li>
+  </ul>
+
+  <h2>Speaking</h2>
+  <ul>
+    <li><b>ICSE 2027</b>, Dublin, April 2027. Accepted paper presentation in the Software Engineering in Practice track.</li>
+    <li><b>University of Utah Student AI Symposium</b>, November 2026. <em>If Everyone Can Build, What Makes an Expert?</em></li>
   </ul>
 
   <h2>Skills</h2>
   <p class="skills"><b>Languages and frameworks</b> Python, TypeScript, JavaScript, SQL, React, Next.js</p>
-  <p><b>AI and infrastructure</b> MCP, LLM APIs, agent evaluation, n8n, GitHub Actions, PostgreSQL, Snowflake, Docker</p>
+  <p><b>AI and infrastructure</b> MCP, LLM APIs, agent evaluation, Claude Code, n8n, GitHub Actions, PostgreSQL, Snowflake, Docker</p>
 
   <h2>Education</h2>
   <p class="role"><b>Herriman High School and Jordan Applied Technology Center</b><span class="when">Expected June 2028</span></p>

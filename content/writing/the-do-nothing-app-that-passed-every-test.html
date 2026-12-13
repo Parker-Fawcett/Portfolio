@@ -13,7 +13,7 @@ read: 4
 <h2 id="why">Why a stub can pass</h2>
 <p>This was a deliberately constructed control, so the stub was built to find the weakest point in the suite. It found one. Many generated checks ask whether the server answers without crashing, not whether it answers correctly. A response that is not a server error satisfies that question, and so does a response that does nothing.</p>
 <p>The tests also came from the same extraction as the spec. If the extraction missed a behavior, the spec does not mention it and no test checks it. Both artifacts share the gap, so the suite agrees with the spec and still disagrees with the original app.</p>
-<p>In the study under review at ICSE 2027, the clearest shared gap was authentication. Rebuilds from the weaker model tier answered every authentication-rejection check incorrectly, and the generated tests did not notice. I wrote about a smaller version of this in <a href="/writing/api-tests-passed-existing-clients-broke/">The API Tests Passed. Existing Clients Broke</a>.</p>
+<p>In the study accepted to ICSE 2027, the clearest shared gap was authentication. Rebuilds from the weaker model tier answered every authentication-rejection check incorrectly, and the generated tests did not notice. I wrote about a smaller version of this in <a href="/writing/api-tests-passed-existing-clients-broke/">The API Tests Passed. Existing Clients Broke</a>.</p>
 
 <h2 id="limits">What this does not show</h2>
 <p>The limits matter as much as the number:</p>

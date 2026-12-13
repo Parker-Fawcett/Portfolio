@@ -1,0 +1,78 @@
+<!doctype html>
+<!--
+  Source for the Open Graph images. Render each with:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \
+    --hide-scrollbars --window-size=1200,630 --virtual-time-budget=4000 \
+    --screenshot=public/images/og.jpg "file://$PWD/tools/og.html?v=home"
+  Variants: home, research, press.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 630px; overflow: hidden; }
+  .card { width: 1200px; height: 630px; padding: 72px 84px; display: flex; flex-direction: column; font-family: 'IBM Plex Sans', sans-serif; }
+  .dark { background: #121316; color: #f1efe9; background-image: linear-gradient(#1e2025 1px, transparent 1px), linear-gradient(90deg, #1e2025 1px, transparent 1px); background-size: 48px 48px; }
+  .light { background: #fbfaf7; color: #16171a; }
+  .kicker { font: 500 17px/1 'IBM Plex Mono', monospace; letter-spacing: .22em; text-transform: uppercase; }
+  .dark .kicker { color: #9ea2aa; }
+  .light .kicker { color: #1c3fb7; }
+  h1 { font-weight: 600; letter-spacing: -.03em; line-height: .95; }
+  .name { font-size: 128px; margin-top: 44px; }
+  .page { font-size: 128px; margin-top: 26px; }
+  .dot { color: #8ea6ff; }
+  .light .dot { color: #1c3fb7; }
+  .sub { font-size: 27px; line-height: 1.4; margin-top: 26px; max-width: 960px; }
+  .dark .sub { color: #c4c6cc; }
+  .light .sub { color: #44474d; }
+  .spacer { flex: 1; }
+  .url { font: 400 19px/1 'IBM Plex Mono', monospace; letter-spacing: .08em; }
+  .dark .url { color: #9ea2aa; }
+  .light .url { color: #666a72; }
+  .rows { margin-top: 30px; margin-bottom: 18px; border-top: 1px solid #d8d5cc; }
+  .row { display: grid; grid-template-columns: 110px 1fr; gap: 24px; padding: 11px 0; border-bottom: 1px solid #e4e2db; align-items: baseline; }
+  .id { font: 600 19px/1 'IBM Plex Mono', monospace; color: #1c3fb7; }
+  .rt { font-size: 24px; font-weight: 600; letter-spacing: -.01em; line-height: 1.2; }
+  .rm { font: 400 16px/1.3 'IBM Plex Mono', monospace; color: #666a72; margin-top: 3px; }
+</style>
+</head>
+<body>
+<script>
+  const v = new URLSearchParams(location.search).get('v') || 'home'
+  const root = document.body
+  if (v === 'research') {
+    root.innerHTML = `<div class="card light">
+      <p class="kicker">Parker Fawcett / Research</p>
+      <h1 class="page">Research<span class="dot">.</span></h1>
+      <div class="rows">
+        <div class="row"><span class="id">R.001</span><div><p class="rt">Shared Blind Spots in Co-Generated Specifications and Acceptance Tests for Agent Rebuilds</p><p class="rm">Accepted / ICSE 2027, SEIP track</p></div></div>
+        <div class="row"><span class="id">R.002</span><div><p class="rt">Rebuild Dossier: Mechanically-Enforced Specs for Agentic App Rebuilds</p><p class="rm">Preprint / arXiv</p></div></div>
+        <div class="row"><span class="id">R.003</span><div><p class="rt">When AUC Survives but Portfolios Do Not</p><p class="rm">Under review / Journal of Financial Data Science</p></div></div>
+      </div>
+      <div class="spacer"></div>
+      <p class="url">parkerfawcett.com/research</p>
+    </div>`
+  } else if (v === 'press') {
+    root.innerHTML = `<div class="card light">
+      <p class="kicker">Press kit</p>
+      <h1 class="name">Parker Fawcett<span class="dot">.</span></h1>
+      <p class="sub">AI engineer at CHG Healthcare. Sole author, ICSE 2027. Founder of Skora.</p>
+      <div class="spacer"></div>
+      <p class="url">Bios, photo and contact / parkerfawcett.com/press</p>
+    </div>`
+  } else {
+    root.innerHTML = `<div class="card dark">
+      <p class="kicker">AI engineering / Research / Founder</p>
+      <h1 class="name">Parker<br>Fawcett<span class="dot">.</span></h1>
+      <p class="sub">Sole author, ICSE 2027. AI engineer at CHG Healthcare. Founder of Skora.</p>
+      <div class="spacer"></div>
+      <p class="url">parkerfawcett.com</p>
+    </div>`
+  }
+</script>
+</body>
+</html>

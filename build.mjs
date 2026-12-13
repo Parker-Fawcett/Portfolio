@@ -1,9 +1,8 @@
 import { rmSync, mkdirSync, cpSync, writeFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { site } from './content/data.mjs'
+import { site, papers, projects, media, service } from './content/data.mjs'
 import { buildPages } from './lib/pages.mjs'
 import { esc, rfc822, plain } from './lib/util.mjs'
-import { papers, projects } from './content/data.mjs'
 
 const OUT = 'dist'
 rmSync(OUT, { recursive: true, force: true })
@@ -48,9 +47,14 @@ writeFileSync(
   join(OUT, 'llms.txt'),
   `# ${site.name}\n\n> ${site.description}\n\n## Research\n${papers
     .map((p) => `- [${p.title}](${p.links[0].href}): ${p.status}. ${plain(p.blurb)}`)
-    .join('\n')}\n\n## Writing\n${posts.map((p) => `- [${p.title}](${site.url}/writing/${p.slug}/): ${p.description}`).join('\n')}\n\n## Projects\n${projects
+    .join('\n')}\n\n## Engineering\nSee ${site.url}/engineering/: sanitized case studies from enterprise agent infrastructure work at CHG Healthcare.\n\n## Writing\n${posts.map((p) => `- [${p.title}](${site.url}/writing/${p.slug}/): ${p.description}`).join('\n')}\n\n## Projects\n${projects
     .map((p) => `- ${p.name} (${p.status}): ${p.summary}`)
-    .join('\n')}\n\n## Pages\n- [About](${site.url}/about/)\n- [Speaking](${site.url}/speaking/)\n- [Press kit](${site.url}/press/)\n- [Contact](mailto:${site.email})\n`,
+    .join('\n')}\n\n## Professional service\n${service
+    .map((s) => `- ${s.role}, ${s.org} (${s.when}): ${s.text}`)
+    .join('\n')}\n\n## Coverage\n${[...media]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .map((m) => `- [${m.title}](${m.href}): ${m.outlet}, ${m.date}`)
+    .join('\n')}\n\n## Pages\n- [Research](${site.url}/research/)\n- [Engineering](${site.url}/engineering/)\n- [Projects](${site.url}/projects/)\n- [Speaking](${site.url}/speaking/)\n- [Service](${site.url}/service/)\n- [Media](${site.url}/media/)\n- [Writing](${site.url}/writing/)\n- [About](${site.url}/about/)\n- [Press kit](${site.url}/press/)\n- [Contact](mailto:${site.email})\n`,
 )
 
 console.log(`built ${pages.length} pages to ${OUT}/`)
