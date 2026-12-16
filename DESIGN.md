@@ -4,7 +4,7 @@ Goal: a content-first personal site that reads as one person's body of work, wit
 
 ## Structure
 
-Home, Research, Engineering, Projects, Speaking, Service, Media, Writing, About, plus a Press kit linked from the footer. Every page is real HTML with its own title, description, canonical URL and structured data.
+Home, Research, Engineering, Projects, Speaking, Service, Media, Writing, About, Contact, plus a Press kit linked from the footer. Every page is real HTML with its own title, description, canonical URL and structured data.
 
 The home page establishes the hierarchy. ICSE 2027, CHG Healthcare, MIT Solve and Yale Tsai CITY sit directly under the introduction. Papers, projects and school details support those credentials instead of competing with them.
 

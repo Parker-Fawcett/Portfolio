@@ -23,6 +23,30 @@ export const nav = [
   { label: 'Media', href: '/media/' },
   { label: 'Writing', href: '/writing/' },
   { label: 'About', href: '/about/' },
+  { label: 'Contact', href: '/contact/' },
+]
+
+export const contactOptions = [
+  {
+    title: 'Engineering and advisory',
+    text: 'Engineering roles and paid advisory on agent infrastructure.',
+    subject: 'Engineering or advisory inquiry',
+  },
+  {
+    title: 'Research and collaboration',
+    text: 'Joint research and replication studies, including open-source work.',
+    subject: 'Research collaboration',
+  },
+  {
+    title: 'Speaking and workshops',
+    text: 'Conference and university talks, plus technical workshops.',
+    subject: 'Speaking or workshop invitation',
+  },
+  {
+    title: 'Press and media',
+    text: 'Interviews and commentary for press and podcasts.',
+    subject: 'Media inquiry',
+  },
 ]
 
 export const socials = [
@@ -351,7 +375,6 @@ export const projects = [
     h: 828,
     summary:
       'Give it a company’s website and it writes a stress-test report. One model argues the strongest case for the business, another attacks it, and the report shows what held up.',
-    links: [{ label: 'Live demo', href: 'https://alvien.onrender.com' }],
   },
   {
     slug: 'fawcett-capital',

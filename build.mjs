@@ -54,7 +54,7 @@ writeFileSync(
     .join('\n')}\n\n## Coverage\n${[...media]
     .sort((a, b) => b.date.localeCompare(a.date))
     .map((m) => `- [${m.title}](${m.href}): ${m.outlet}, ${m.date}`)
-    .join('\n')}\n\n## Pages\n- [Research](${site.url}/research/)\n- [Engineering](${site.url}/engineering/)\n- [Projects](${site.url}/projects/)\n- [Speaking](${site.url}/speaking/)\n- [Service](${site.url}/service/)\n- [Media](${site.url}/media/)\n- [Writing](${site.url}/writing/)\n- [About](${site.url}/about/)\n- [Press kit](${site.url}/press/)\n- [Contact](mailto:${site.email})\n`,
+    .join('\n')}\n\n## Pages\n- [Research](${site.url}/research/)\n- [Engineering](${site.url}/engineering/)\n- [Projects](${site.url}/projects/)\n- [Speaking](${site.url}/speaking/)\n- [Service](${site.url}/service/)\n- [Media](${site.url}/media/)\n- [Writing](${site.url}/writing/)\n- [About](${site.url}/about/)\n- [Press kit](${site.url}/press/)\n- [Contact](${site.url}/contact/)\n`,
 )
 
 console.log(`built ${pages.length} pages to ${OUT}/`)
