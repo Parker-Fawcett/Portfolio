@@ -5,6 +5,7 @@
 export const site = {
   url: 'https://www.parkerfawcett.com',
   name: 'Parker Fawcett',
+  mark: 'PF',
   email: 'Parkerscottfawcett@gmail.com',
   tagline: 'AI engineer, researcher and founder',
   description:
@@ -17,6 +18,14 @@ export const site = {
 export const nav = [
   { label: 'Research', href: '/research/' },
   { label: 'Engineering', href: '/engineering/' },
+  { label: 'Writing', href: '/writing/' },
+  { label: 'About', href: '/about/' },
+  { label: 'Contact', href: '/contact/' },
+]
+
+export const footerNav = [
+  { label: 'Research', href: '/research/' },
+  { label: 'Engineering', href: '/engineering/' },
   { label: 'Projects', href: '/projects/' },
   { label: 'Speaking', href: '/speaking/' },
   { label: 'Service', href: '/service/' },
@@ -24,6 +33,7 @@ export const nav = [
   { label: 'Writing', href: '/writing/' },
   { label: 'About', href: '/about/' },
   { label: 'Contact', href: '/contact/' },
+  { label: 'Press kit', href: '/press/' },
 ]
 
 export const contactOptions = [
