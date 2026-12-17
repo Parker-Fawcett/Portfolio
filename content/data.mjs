@@ -9,7 +9,7 @@ export const site = {
   email: 'Parkerscottfawcett@gmail.com',
   tagline: 'AI engineer, researcher and founder',
   description:
-    'Parker Fawcett is a 17-year-old AI engineer at CHG Healthcare, an independent researcher whose paper was accepted to ICSE 2027, and the founder of Skora.',
+    'Parker Fawcett is an AI engineer at CHG Healthcare, an independent researcher whose paper was accepted to ICSE 2027, and the founder of Skora.',
   resumePath: '/resume.pdf?v=4',
   speakerProfile: 'https://sessionize.com/parker-fawcett/',
   ogImage: '/images/og.jpg?v=4',
@@ -139,7 +139,7 @@ export const papers = [
   address   = {Dublin, Ireland},
   note      = {Accepted}
 }`,
-    ld: { url: 'https://conf.researchr.org/track/icse-2027/icse-2027-seip' },
+    ld: { url: site.url + '/research/#icse-2027' },
   },
   {
     id: 'R.002',
@@ -579,6 +579,7 @@ export const media = [
   {
     date: '2026-10-04',
     outlet: 'TechBuzz News',
+    profile: true,
     title: 'At 16, Parker Fawcett Is Building Software: Testing the Limits of AI Coding Agents',
     href: 'https://www.techbuzznews.com/at-16-parker-fawcett-is-building-software-and-testing-the-limits-of-ai-coding-agents/',
     note: 'A feature on my engineering work, the business and the software engineering research.',
