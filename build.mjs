@@ -25,7 +25,7 @@ const passthrough = [
   { path: '/roblox/', lastmod: '2026-10-27', priority: '0.5' },
   { path: '/roblox/nightmart/', lastmod: '2026-10-27', priority: '0.5' },
 ]
-const sitemapImages = (e) => (usesPortrait(e.path) ? [personLd.image] : e.images || [])
+const sitemapImages = (e) => [...(usesPortrait(e.path) ? [personLd.image] : []), ...(e.images || [])]
   .map(src => `<image:image><image:loc>${esc(src)}</image:loc></image:image>`).join('')
 const entries = [...pages.filter((p) => !p.skipSitemap), ...passthrough]
 writeFileSync(
