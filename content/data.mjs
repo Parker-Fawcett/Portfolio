@@ -453,6 +453,18 @@ export const talks = {
     {
       date: '2026-11-19',
       when: 'November 19, 2026',
+      photos: [
+        {
+          src: '/images/parker-fawcett-utah-ai-lightning-talk.webp',
+          alt: 'Parker Fawcett speaking in front of a slide about independent scrutiny at the University of Utah',
+          width: 1536, height: 864,
+        },
+        {
+          src: '/images/parker-fawcett-utah-ai-symposium.webp',
+          alt: 'Parker Fawcett holding a microphone at the lectern during the University of Utah Student-Led AI Symposium',
+          width: 1080, height: 987,
+        },
+      ],
       title: 'If Everyone Can Build, What Makes an Expert?',
       event: 'University of Utah Student-Led AI Symposium',
       place: 'Gould Auditorium, Salt Lake City, session on AI and the Future of Work',
