@@ -11,6 +11,7 @@ export const site = {
   description:
     'Parker Fawcett is a 17-year-old AI engineer at CHG Healthcare, an independent researcher whose paper was accepted to ICSE 2027, and the founder of Skora.',
   resumePath: '/resume.pdf?v=4',
+  speakerProfile: 'https://sessionize.com/parker-fawcett/',
   ogImage: '/images/og.jpg?v=4',
   built: new Date().toISOString().slice(0, 10),
 }
