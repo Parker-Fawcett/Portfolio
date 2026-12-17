@@ -70,6 +70,12 @@ export const socials = [
   { label: 'Google Scholar', href: 'https://scholar.google.com/citations?hl=en&user=y4WhQAIAAAAJ' },
 ]
 
+export const researchProfiles = [
+  ...socials.filter((s) => ['ORCID', 'Google Scholar'].includes(s.label)),
+  { label: 'DBLP', href: 'https://dblp.org/pid/445/6330.html' },
+  { label: 'OpenAlex', href: 'https://openalex.org/authors/A5147673739' },
+]
+
 // The four credentials that carry the site. Everything else supports these.
 export const credentials = [
   { label: 'Research', title: 'ICSE 2027', text: 'Paper accepted, Software Engineering in Practice track' },
