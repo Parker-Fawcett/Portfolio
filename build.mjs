@@ -4,7 +4,7 @@ import { site, papers, projects, media, service } from './content/data.mjs'
 import { buildPages } from './lib/pages.mjs'
 import { esc, rfc822, plain } from './lib/util.mjs'
 
-import { personLd } from './lib/layout.mjs'
+import { personLd, usesPortrait } from './lib/layout.mjs'
 
 const OUT = 'dist'
 rmSync(OUT, { recursive: true, force: true })
@@ -25,11 +25,13 @@ const passthrough = [
   { path: '/roblox/', lastmod: '2026-10-27', priority: '0.5' },
   { path: '/roblox/nightmart/', lastmod: '2026-10-27', priority: '0.5' },
 ]
+const sitemapImages = (e) => (usesPortrait(e.path) ? [personLd.image] : e.images || [])
+  .map(src => `<image:image><image:loc>${esc(src)}</image:loc></image:image>`).join('')
 const entries = [...pages.filter((p) => !p.skipSitemap), ...passthrough]
 writeFileSync(
   join(OUT, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${entries
-    .map((e) => `  <url><loc>${site.url}${e.path}</loc><lastmod>${e.lastmod}</lastmod><priority>${e.priority}</priority>${e.path === '/' || e.path === '/press/' ? `<image:image><image:loc>${esc(personLd.image)}</image:loc></image:image>` : ''}</url>`)
+    .map((e) => `  <url><loc>${site.url}${e.path}</loc><lastmod>${e.lastmod}</lastmod><priority>${e.priority}</priority>${sitemapImages(e)}</url>`)
     .join('\n')}\n</urlset>\n`,
 )
 

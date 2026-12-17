@@ -155,6 +155,13 @@ h3 { font-size: 1.3rem; }
 /* rows */
 .rows { display: block; }
 .row { padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
+.talk-photos { max-width: 44rem; margin: 1.25rem 0; }
+.talk-photos > div { display: flex; gap: .65rem; align-items: center; }
+.talk-photos a { flex: 1; min-width: 0; }
+.talk-photos a:first-child { flex: 1.625; }
+.talk-photos img { width: 100%; height: auto; border-radius: 8px; }
+@media (max-width: 36rem) { .talk-photos > div { display: grid; } }
+.talk-photos figcaption { margin-top: .55rem; color: var(--muted); font-size: .875rem; }
 .row:last-child { border-bottom: 0; }
 .row h3 { margin-bottom: .5rem; }
 .row h3 a { color: var(--ink); text-decoration: none; }
