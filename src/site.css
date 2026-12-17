@@ -120,7 +120,6 @@ h3 { font-size: 1.3rem; }
 .directory a:hover, .directory a:focus-visible { color: var(--accent); }
 .photo-links, .section-links { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(.8rem,3vw,2rem); }
 .photo-links img { aspect-ratio: 16/9; object-fit: cover; height: auto; margin-bottom: .85rem; }
-.photo-links img[src$="rebuild-dossier.webp"] { object-fit: contain; background: #f7f7f6; }
 .photo-links strong { display: flex; align-items: center; justify-content: space-between; font: 500 clamp(1.25rem,4.8vw,2rem)/1.15 var(--serif); }
 .photo-links strong::after { content: '→'; color: var(--accent); font: 400 .8em var(--sans); }
 .photo-links span { display: block; margin-top: .25rem; font-size: clamp(.83rem,2vw,1rem); line-height: 1.35; color: var(--ink-2); }
