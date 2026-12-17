@@ -118,9 +118,9 @@ h3 { font-size: 1.3rem; }
 .intro h1 em { font-weight: 400; }
 .intro .kicker span { color: var(--muted); }
 .intro .kicker span::before { content: ' / '; padding-inline: .45rem; }
-.byline { font-size: 1.02rem; color: var(--ink-2); max-width: 45ch; margin: .85rem 0 0; }
-.byline a { color: inherit; text-decoration-color: var(--line-2); }
-.byline a:hover { color: var(--accent); }
+.intro-credit { font-size: 1.02rem; color: var(--ink-2); max-width: 45ch; margin: .85rem 0 0; }
+.intro-credit a { color: inherit; text-decoration-color: var(--line-2); }
+.intro-credit a:hover { color: var(--accent); }
 .intro h1 { font-size: clamp(3rem, 7.1vw, 5.35rem); letter-spacing: -.045em; line-height: 1.03; }
 .intro-copy > p:first-child { margin: 1rem 0 0; max-width: 36ch; font: 400 clamp(1.45rem, 2.2vw, 1.85rem)/1.24 var(--serif); letter-spacing: -.015em; text-wrap: pretty; }
 .intro-copy p:first-child a { color: inherit; text-decoration-color: var(--line-2); }
