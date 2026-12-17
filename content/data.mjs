@@ -132,7 +132,7 @@ export const papers = [
   address   = {Dublin, Ireland},
   note      = {Accepted}
 }`,
-    ld: { url: 'https://conf.researchr.org/track/icse-2027/icse-2027-seip', datePublished: '2027' },
+    ld: { url: 'https://conf.researchr.org/track/icse-2027/icse-2027-seip' },
   },
   {
     id: 'R.002',
@@ -520,6 +520,14 @@ export const recognition = [
 
 export const media = [
   {
+    date: '2026-12-16',
+    outlet: 'University of Utah Office of AI',
+    title: 'Beyond Passing Tests: A Young Researcher Explores What Makes AI-Generated Software Trustworthy',
+    href: 'https://ai.utah.edu/blog/posts/2026/what-makes-ai-generated-software-trustworthy.php',
+    note: 'Callie Reed covers my ICSE 2027 paper and how an AI-generated application can pass its tests while missing the behavior users expect.',
+    profile: true,
+  },
+  {
     date: '2026-12-09',
     outlet: 'University of Utah, Office of Information Technology',
     title: 'Student AI Symposium builds on a strong first year, national recognition',
@@ -571,7 +579,7 @@ export const media = [
 ]
 
 export const mediaNote =
-  'Seven pieces of coverage so far. Several draw on the same interviews or syndicate one another, so this is a record of where the work appeared rather than seven independent interviews.'
+  'Some outlets republished the same story or drew on the same interview.'
 
 // A Business Insider feature is in progress. Add it to `media` only after it publishes,
 // with the real headline, author, URL and date.
