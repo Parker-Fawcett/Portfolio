@@ -4,6 +4,8 @@ import { site, papers, projects, media, service } from './content/data.mjs'
 import { buildPages } from './lib/pages.mjs'
 import { esc, rfc822, plain } from './lib/util.mjs'
 
+import { personLd } from './lib/layout.mjs'
+
 const OUT = 'dist'
 rmSync(OUT, { recursive: true, force: true })
 mkdirSync(OUT, { recursive: true })
@@ -26,8 +28,8 @@ const passthrough = [
 const entries = [...pages.filter((p) => !p.skipSitemap), ...passthrough]
 writeFileSync(
   join(OUT, 'sitemap.xml'),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries
-    .map((e) => `  <url><loc>${site.url}${e.path}</loc><lastmod>${e.lastmod}</lastmod><priority>${e.priority}</priority></url>`)
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${entries
+    .map((e) => `  <url><loc>${site.url}${e.path}</loc><lastmod>${e.lastmod}</lastmod><priority>${e.priority}</priority>${e.path === '/' || e.path === '/press/' ? `<image:image><image:loc>${esc(personLd.image)}</image:loc></image:image>` : ''}</url>`)
     .join('\n')}\n</urlset>\n`,
 )
 
