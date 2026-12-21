@@ -103,12 +103,6 @@ export const papers = [
       'A study of 30 frozen agent rebuilds. When one pipeline writes both the specification and the acceptance tests, the two can miss the same requirements. A constant-response implementation passed all 32 test files and matched 0 of 77 behavioral checks.',
     summary:
       'The paper examines whether a coding agent that rebuilds an application from an extracted specification and generated tests can be trusted when the suite goes green. Across 30 frozen rebuilds, the specification and the tests were produced from the same source material, so they could inherit the same gaps. The study adds independent behavioral verification, written apart from the generated suite, and reports what the generated checks missed.',
-    stats: [
-      { value: '336', label: 'Valid submissions to the track' },
-      { value: '140', label: 'Accepted papers' },
-      { value: '41.7%', label: 'Track acceptance rate' },
-      { value: '30', label: 'Frozen rebuilds studied' },
-    ],
     method: [
       '30 frozen application rebuilds, each built by a coding agent from extracted contracts and generated tests.',
       'Independent behavioral verification against the original application, written separately from the generated suite.',
@@ -119,7 +113,6 @@ export const papers = [
       { term: 'Status', text: 'Accepted December 11, 2026' },
       { term: 'Author', text: 'Parker Fawcett, sole author' },
       { term: 'Conference', text: 'April 25 to May 1, 2027, Dublin, Ireland' },
-      { term: 'Track', text: '336 valid submissions, 140 accepted papers, 41.7% acceptance rate' },
       { term: 'Proceedings', text: 'ACM and IEEE proceedings link to be added when published' },
     ],
     links: [
