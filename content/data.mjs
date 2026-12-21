@@ -9,7 +9,7 @@ export const site = {
   email: 'Parkerscottfawcett@gmail.com',
   tagline: 'AI engineer, researcher and founder',
   description:
-    'Parker Fawcett is an AI engineer at CHG Healthcare, an independent researcher whose paper was accepted to ICSE 2027, and the founder of Skora.',
+    'Parker Fawcett is a part-time AI engineer at CHG Healthcare, an independent researcher whose paper was accepted to ICSE 2027, and the founder of Skora.',
   resumePath: '/resume.pdf?v=4',
   speakerProfile: 'https://sessionize.com/parker-fawcett/',
   ogImage: '/images/og.jpg?v=4',
@@ -65,6 +65,7 @@ export const socials = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/parker-fawcett-0713a7407/' },
   { label: 'arXiv', href: 'https://arxiv.org/abs/2608.23616' },
   { label: 'SSRN', href: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7468682' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@ParkerFawcett' },
   { label: 'Substack', href: 'https://substack.com/@parkerfawcett' },
   { label: 'X', href: 'https://x.com/Parker_Fawcett' },
   { label: 'ORCID', href: 'https://orcid.org/0009-0003-9699-7422' },
@@ -604,7 +605,7 @@ export const timeline = [
     when: 'October 2026 to present',
     role: 'AI Engineer',
     org: 'CHG Healthcare, Enterprise Data & AI',
-    text: 'Moved from a summer internship into a year-round engineering role. Helped move shared Claude Code skills from copied files to a plugin marketplace where repositories can opt into updates. Built a recruiting research pipeline that reduces the manual review queue by about 94%. Wrote the checks and runbook a colleague used to run a later build independently. See [Engineering](/engineering/).',
+    text: 'Moved from a summer internship into a part-time, year-round engineering role. Helped move shared Claude Code skills from copied files to a plugin marketplace where repositories can opt into updates. Built a recruiting research pipeline that reduces the manual review queue by about 94%. Wrote the checks and runbook a colleague used to run a later build independently. See [Engineering](/engineering/).',
   },
   {
     when: 'June 2026 to October 2026',
@@ -672,9 +673,9 @@ export const now = [
 
 export const bios = {
   short:
-    'Parker Fawcett is a 17-year-old AI engineer, independent software engineering researcher and founder in Utah. He builds enterprise agent infrastructure at CHG Healthcare and is the sole author of a paper accepted to the 2027 IEEE/ACM International Conference on Software Engineering. He created [Rebuild Dossier](https://github.com/Parker-Fawcett/rebuild-dossier), an open-source system for testing AI-generated software, and founded the college admissions platform Skora.',
+    'Parker Fawcett is a high school student in Utah who works part-time as an AI Engineer at CHG Healthcare. He created [Rebuild Dossier](https://github.com/Parker-Fawcett/rebuild-dossier) to test AI-generated software and founded Skora, a platform for college counselors. His single-author paper was accepted to the Software Engineering in Practice track at ICSE 2027.',
   long: [
-    'Parker Fawcett is a 17-year-old AI engineer, independent software engineering researcher and founder based in Utah. He works in Enterprise Data & AI at CHG Healthcare, where he builds agent infrastructure and the validation around it. He is the sole author of a paper accepted to the Software Engineering in Practice track of the 2027 IEEE/ACM International Conference on Software Engineering.',
+    'Parker Fawcett is a 17-year-old AI engineer, independent software engineering researcher and founder based in Utah. He works part-time in Enterprise Data & AI at CHG Healthcare, where he builds agent infrastructure and the validation around it. He is the sole author of a paper accepted to the Software Engineering in Practice track of the 2027 IEEE/ACM International Conference on Software Engineering.',
     'His research asks how to tell whether a coding agent built the software it was asked to build. Rebuild Dossier is an open-source MCP server that extracts an existing app’s interface contracts and produces a test-backed spec for an agent to rebuild from. His 2026 arXiv preprint reports the successful and failed evaluations of that process. The accepted follow-up paper, *Shared Blind Spots in Co-Generated Specifications and Acceptance Tests for Agent Rebuilds*, studies 30 frozen rebuilds and shows how a specification and a test suite produced from the same source can miss the same requirements. A separate finance paper, *When AUC Survives but Portfolios Do Not*, is under review at the Journal of Financial Data Science.',
     'He founded Skora, a college admissions platform developed with feedback from counselor pilots, and runs other products under Fawcett Capital LLC. He founded Code Elevation, a youth coding competition sponsored by CHG Healthcare and Pluralsight. He served as a solution reviewer for MIT Solve’s 2027 Global Challenges, completed 15 application evaluations, and joined the Tsai CITY Mentor Network at Yale. He spoke at the University of Utah Student AI Symposium in November 2026 on how AI changes the way beginners become experts. His work has been covered by TechBuzz News, Silicon Slopes, the Salt Lake Business Journal and the University of Utah.',
   ],
@@ -682,7 +683,7 @@ export const bios = {
 
 export const pressFacts = [
   { term: 'Age', text: '17' },
-  { term: 'Current role', text: 'AI Engineer, CHG Healthcare, Enterprise Data & AI' },
+  { term: 'Current role', text: 'AI Engineer (part-time), CHG Healthcare, Enterprise Data & AI' },
   { term: 'Research', text: 'One paper accepted to ICSE 2027 (SEIP track), sole author. Two preprints: Rebuild Dossier on arXiv and a finance paper on SSRN that is under review at the Journal of Financial Data Science.' },
   { term: 'Company', text: 'Founder and product developer at Skora, a college admissions platform. Products operate under Fawcett Capital LLC.' },
   { term: 'Professional service', text: 'MIT Solve solution reviewer, 2027 Global Challenges. Tsai CITY Mentor Network at Yale.' },

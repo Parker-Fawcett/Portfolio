@@ -124,6 +124,23 @@ h3 { font-size: 1.3rem; }
 .intro h1 { font-size: clamp(3rem, 7.1vw, 5.35rem); letter-spacing: -.045em; line-height: 1.03; }
 .intro-copy > p:first-child { margin: 1rem 0 0; max-width: 36ch; font: 400 clamp(1.45rem, 2.2vw, 1.85rem)/1.24 var(--serif); letter-spacing: -.015em; text-wrap: pretty; }
 .intro-copy p:first-child a { color: inherit; text-decoration-color: var(--line-2); }
+.story-link {
+  display: grid; align-items: center; gap: .4rem 1.6rem;
+  grid-template-columns: auto 1fr auto; border-top: 1px solid var(--line);
+  padding: 1.25rem 0; color: var(--ink); text-decoration: none;
+}
+.story-link strong { font: 500 clamp(1.34rem, 2.45vw, 1.85rem)/1.15 var(--serif); text-wrap: balance; }
+.story-link span:first-child { color: var(--muted); font: 400 .8rem var(--mono); }
+.story-link span:last-child { color: var(--accent); font-size: 1.4rem; }
+.story-link:hover strong { color: var(--accent); text-decoration: underline; }
+.email-line { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; }
+.email-line a { overflow-wrap: anywhere; font-size: clamp(.96rem, 4.4vw, 1.2rem); }
+.email-line button { min-height: 44px; padding: 0 .9rem; color: var(--accent); font: 500 .92rem var(--sans); background: var(--accent-wash); border: 0; border-radius: 3px; cursor: pointer; }
+@media (max-width: 42rem) {
+  .story-link { grid-template-columns: 1fr auto; column-gap: .5rem; padding-block: 1rem; }
+  .story-link span:last-child { grid-area: 1 / 2 / 3 / 3; }
+  .story-link strong { grid-column: 1; }
+}
 .directory { padding: 1.6rem 0 .8rem; border-block: 1px solid var(--line); }
 .directory a { color: var(--ink); text-decoration: none; }
 .directory a:hover, .directory a:focus-visible { color: var(--accent); }
@@ -162,7 +179,8 @@ h3 { font-size: 1.3rem; }
   .intro .cta { display: grid; grid-template-columns: 1.25fr 1fr; margin-top: 1rem; }
   .intro .btn { text-align: center; padding-inline: .45rem; }
   .paper-link { padding-block: .65rem; border-block: 1px solid var(--line); margin-top: 1.25rem; gap: .2rem .55rem; }
-  .paper-link span { font-size: .87rem; }
+  .paper-link span { font-size: clamp(.76rem, 3.7vw, .87rem); }
+  .paper-link { display: grid; grid-template-columns: auto 1fr auto; }
   .paper-link::after { margin-left: auto; }
   .mentions a:first-child, .compact-foot a:first-child { flex-basis: 100%; }
 }
