@@ -20,6 +20,7 @@ export const nav = [
   { label: 'Research', href: '/research/' },
   { label: 'Engineering', href: '/engineering/' },
   { label: 'Writing', href: '/writing/' },
+  { label: 'Book', href: '/book/' },
   { label: 'About', href: '/about/' },
   { label: 'Contact', href: '/contact/' },
 ]
@@ -32,6 +33,7 @@ export const footerNav = [
   { label: 'Service', href: '/service/' },
   { label: 'Media', href: '/media/' },
   { label: 'Writing', href: '/writing/' },
+  { label: 'Book', href: '/book/' },
   { label: 'About', href: '/about/' },
   { label: 'Contact', href: '/contact/' },
   { label: 'Press kit', href: '/press/' },
@@ -677,6 +679,5 @@ export const pressFacts = [
   { term: 'Company', text: 'Founder and product developer at Skora, a college admissions platform. Products operate under Fawcett Capital LLC.' },
   { term: 'Professional service', text: 'MIT Solve solution reviewer, 2027 Global Challenges. Tsai CITY Mentor Network at Yale.' },
   { term: 'Speaking', text: 'University of Utah Student AI Symposium, November 2026. ICSE 2027 in Dublin, April 2027.' },
-  { term: 'Book', text: 'Experience Without Permission, in progress' },
   { term: 'Location', text: 'Utah' },
 ]
