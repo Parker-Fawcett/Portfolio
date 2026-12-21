@@ -10,7 +10,7 @@ export const site = {
   tagline: 'AI engineer, researcher and founder',
   description:
     'Parker Fawcett is a part-time AI engineer at CHG Healthcare, an independent researcher whose paper was accepted to ICSE 2027, and the founder of Skora.',
-  resumePath: '/resume.pdf?v=4',
+  resumePath: '/resume.pdf?v=5',
   speakerProfile: 'https://sessionize.com/parker-fawcett/',
   ogImage: '/images/og.jpg?v=4',
   built: new Date().toISOString().slice(0, 10),
@@ -197,9 +197,9 @@ export const engineering = [
     problem:
       'Shared agent skills were copied from repository to repository. Every improvement meant another round of manual copying, and versions drifted between projects.',
     approach:
-      'Moved the collection from copied files to a plugin marketplace, so each repository opts into the skills it needs and receives updates. Added project configuration for fourteen repositories and CI validation so a broken skill fails before it reaches a team.',
+      'I moved shared skills into a plugin marketplace and added automated checks for changes.',
     outcome:
-      'About 59 pull requests authored as the platform moved from copied files to a plugin marketplace. Fourteen repositories now carry project configurations.',
+      'Teams can choose which skills to install and receive updates without copying files between projects.',
     tags: ['Agent infrastructure', 'Plugin marketplace', 'CI validation'],
   },
   {
@@ -210,10 +210,10 @@ export const engineering = [
     problem:
       'Career fairs and campaigns produce long candidate lists. Each name needs research, enrichment, identity resolution and deduplication before it can be staged for campaign staff.',
     approach:
-      'Built a Claude Code and n8n pipeline that researches candidates, enriches records, resolves duplicate identities and stages results for Salesforce. Matching rules route uncertain pairs to a human instead of guessing.',
+      'I built a tool to compare records and flag possible duplicates for review.',
     outcome:
-      'Supported roughly 25 career fairs and campaigns. The review queue fell about 94%, from 12,200 candidate pairs to 689.',
-    tags: ['Claude Code', 'n8n', 'Identity resolution', 'Salesforce'],
+      'Recruiters can focus on ambiguous matches while the tool handles straightforward ones.',
+    tags: ['Record matching', 'Human review'],
   },
   {
     id: 'handoff',
@@ -243,8 +243,6 @@ export const engineering = [
   },
 ]
 
-export const engineeringNote =
-  'Two current projects are in progress and subject to disclosure review, so they are not described here yet.'
 
 export const projects = [
   {
@@ -252,14 +250,15 @@ export const projects = [
     name: 'Rebuild Dossier',
     kind: 'Open-source research tool',
     year: '2026 to present',
-    status: 'Accepted at ICSE 2027',
+    status: 'Open source',
     image: '/images/rebuild-dossier.webp',
     alt: 'Rebuild Dossier project card with test and paper counts',
     w: 800,
     h: 500,
     summary:
-      'Records what an app does before an AI agent rebuilds it, so the agent has a spec to work from and a test suite you can audit. The papers report where that process catches problems and where a green run still hides them.',
+      'I built a tool that gives a coding agent a description of an app and tests for its replacement. Then I tried to fool the tests with a program that always says “OK.”',
     links: [
+      { label: 'Try the experiment', href: '/writing/the-do-nothing-app-that-passed-every-test/#experiment' },
       { label: 'Source', href: 'https://github.com/Parker-Fawcett/rebuild-dossier' },
       { label: 'Paper', href: 'https://arxiv.org/abs/2608.23616' },
       { label: 'Research page', href: '/research/' },
@@ -605,7 +604,7 @@ export const timeline = [
     when: 'October 2026 to present',
     role: 'AI Engineer',
     org: 'CHG Healthcare, Enterprise Data & AI',
-    text: 'Moved from a summer internship into a part-time, year-round engineering role. Helped move shared Claude Code skills from copied files to a plugin marketplace where repositories can opt into updates. Built a recruiting research pipeline that reduces the manual review queue by about 94%. Wrote the checks and runbook a colleague used to run a later build independently. See [Engineering](/engineering/).',
+    text: 'Moved from a summer internship into a part-time, year-round engineering role. Helped move shared Claude Code skills from copied files to a plugin marketplace where repositories can opt into updates. Built a tool to flag possible duplicate records for recruiters. Wrote the checks and runbook a colleague used to run a later build independently. See [Engineering](/engineering/).',
   },
   {
     when: 'June 2026 to October 2026',
@@ -664,11 +663,8 @@ export const timeline = [
 ]
 
 export const now = [
-  'The ICSE 2027 SEIP paper is accepted. I present it in Dublin between April 25 and May 1, 2027.',
-  'A finance paper on model evaluation is under review at the Journal of Financial Data Science.',
-  'Extending the rebuild study from one application to several, with independent behavioral checks and explicit false-positive and false-negative counts. This is in progress and has no results yet.',
-  'Using feedback from counselor pilots to develop [Skora](/projects/#skora).',
-  'Writing *Experience Without Permission*, a book about how AI changes the way beginners become experts.',
+  'I’m extending the [Rebuild Dossier study](/research/) beyond one application to see which failures show up again.',
+  'I’m using feedback from college counselors to improve [Skora](/projects/#skora).',
 ]
 
 export const bios = {
