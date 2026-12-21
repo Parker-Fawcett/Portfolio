@@ -1,6 +1,7 @@
 import { rmSync, mkdirSync, cpSync, writeFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { site, papers, projects, media, service } from './content/data.mjs'
+import { book } from './content/book.mjs'
 import { buildPages } from './lib/pages.mjs'
 import { esc, rfc822, plain } from './lib/util.mjs'
 
@@ -51,7 +52,7 @@ writeFileSync(
   join(OUT, 'llms.txt'),
   `# ${site.name}\n\n> ${site.description}\n\n## Research\n${papers
     .map((p) => `- [${p.title}](${p.links[0].href}): ${p.status}. ${plain(p.blurb)}`)
-    .join('\n')}\n\n## Engineering\nSee ${site.url}/engineering/: sanitized case studies from enterprise agent infrastructure work at CHG Healthcare.\n\n## Writing\n${posts.map((p) => `- [${p.title}](${site.url}/writing/${p.slug}/): ${p.description}`).join('\n')}\n\n## Projects\n${projects
+    .join('\n')}\n\n## Engineering\nSee ${site.url}/engineering/: sanitized case studies from enterprise agent infrastructure work at CHG Healthcare.\n\n## Book\n- [${book.title}](${site.url}/book/) — ${book.subtitle}. Forthcoming.\n\n## Writing\n${posts.map((p) => `- [${p.title}](${site.url}/writing/${p.slug}/): ${p.description}`).join('\n')}\n\n## Projects\n${projects
     .map((p) => `- ${p.name} (${p.status}): ${p.summary}`)
     .join('\n')}\n\n## Professional service\n${service
     .map((s) => `- ${s.role}, ${s.org} (${s.when}): ${s.text}`)
