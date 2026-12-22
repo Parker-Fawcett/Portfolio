@@ -529,6 +529,14 @@ export const recognition = [
 
 export const media = [
   {
+    date: '2026-12-22',
+    outlet: 'Business Insider',
+    title: "I'm 17 and never liked coding. Thanks to AI, I already have a job as an engineer.",
+    href: 'https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12',
+    note: 'As told to Alice Tecotzky. How I went from avoiding code to building AI tools at CHG Healthcare while still in high school.',
+    profile: true,
+  },
+  {
     date: '2026-12-16',
     outlet: 'University of Utah Office of AI',
     title: 'Beyond Passing Tests: A Young Researcher Explores What Makes AI-Generated Software Trustworthy',
@@ -590,9 +598,6 @@ export const media = [
 
 export const mediaNote =
   'Some outlets republished the same story or drew on the same interview.'
-
-// A Business Insider feature is in progress. Add it to `media` only after it publishes,
-// with the real headline, author, URL and date.
 
 export const timeline = [
   {
