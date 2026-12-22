@@ -5,8 +5,6 @@ import { book } from './content/book.mjs'
 import { buildPages } from './lib/pages.mjs'
 import { esc, rfc822, plain } from './lib/util.mjs'
 
-import { personLd, usesPortrait } from './lib/layout.mjs'
-
 const OUT = 'dist'
 rmSync(OUT, { recursive: true, force: true })
 mkdirSync(OUT, { recursive: true })
@@ -26,7 +24,7 @@ const passthrough = [
   { path: '/roblox/', lastmod: '2026-10-27', priority: '0.5' },
   { path: '/roblox/nightmart/', lastmod: '2026-10-27', priority: '0.5' },
 ]
-const sitemapImages = (e) => [...(usesPortrait(e.path) ? [personLd.image] : []), ...(e.images || [])]
+const sitemapImages = (e) => (e.images || [])
   .map(src => `<image:image><image:loc>${esc(src)}</image:loc></image:image>`).join('')
 const entries = [...pages.filter((p) => !p.skipSitemap), ...passthrough]
 writeFileSync(
