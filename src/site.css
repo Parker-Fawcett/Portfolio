@@ -123,6 +123,38 @@ h3 { font-size: 1.3rem; }
 .email-line a { overflow-wrap: anywhere; font-size: clamp(.96rem, 4.4vw, 1.2rem); }
 .email-line button { min-height: 44px; padding: 0 .9rem; color: var(--accent); font: 500 .92rem var(--sans); background: var(--accent-wash); border: 0; border-radius: 3px; cursor: pointer; }
 
+/* Homepage editorial pull quote */
+.signature-quote {
+  margin: 0 0 clamp(1.6rem, 4vw, 3rem);
+  padding: clamp(1.35rem, 3.6vw, 2.9rem) clamp(1.1rem, 4vw, 3.2rem);
+  background: var(--accent-wash);
+  border-inline-start: 4px solid var(--accent);
+}
+.signature-quote blockquote { margin: 0; }
+.signature-quote blockquote p {
+  max-width: 37ch;
+  margin: 0;
+  font: 400 clamp(1.65rem, 3.8vw, 3.15rem)/1.15 var(--serif);
+  letter-spacing: -.035em;
+  text-wrap: pretty;
+  overflow-wrap: normal;
+}
+.signature-quote em { color: var(--accent); font-weight: 500; }
+.signature-quote figcaption {
+  display: flex; align-items: baseline; flex-wrap: wrap;
+  gap: .4rem 1.25rem;
+  margin-top: clamp(1rem, 2.4vw, 1.75rem);
+  font-size: .9rem; line-height: 1.45;
+}
+.quote-author { color: var(--ink); font-weight: 600; }
+.quote-source { color: var(--accent); font-weight: 500; text-decoration: underline; }
+@media (max-width: 46rem) {
+  .signature-quote { margin-bottom: 1.4rem; padding: 1.25rem 1rem; }
+  .signature-quote blockquote p { font-size: clamp(1.55rem, 6vw, 2.1rem); letter-spacing: -.02em; }
+  .signature-quote figcaption { display: grid; gap: .25rem; }
+  .quote-source { min-height: 44px; display: flex; align-items: center; flex-wrap: wrap; column-gap: .25em; }
+}
+
 .directory { padding: clamp(1.6rem, 4vw, 3rem) 0 .8rem; border-bottom: 1px solid var(--line); }
 .directory a { color: var(--ink); text-decoration: none; }
 .directory a:hover, .directory a:focus-visible { color: var(--accent); }
