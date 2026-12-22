@@ -64,7 +64,7 @@ export const contactOptions = [
 
 export const socials = [
   { label: 'GitHub', href: 'https://github.com/Parker-Fawcett' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/parker-fawcett-0713a7407/' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/parkerfawcett' },
   { label: 'arXiv', href: 'https://arxiv.org/abs/2608.23616' },
   { label: 'SSRN', href: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7468682' },
   { label: 'YouTube', href: 'https://www.youtube.com/@ParkerFawcett' },
