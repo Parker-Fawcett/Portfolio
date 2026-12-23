@@ -345,23 +345,6 @@ export const projects = [
     links: [{ label: 'codeelevation.org', href: 'https://codeelevation.org' }],
   },
   {
-    slug: 'nightmart',
-    name: 'Nightmart',
-    kind: 'Roblox horror game',
-    year: '2026',
-    status: 'Published',
-    image: '/images/roblox/nightmart-compare.webp',
-    alt: 'Nightmart inspection screen comparing a live face with the face on a license',
-    w: 1318,
-    h: 1080,
-    summary:
-      'You are the night clerk. Customers arrive at your window, you compare their faces with their licenses, and you close the window on anything that is not who it claims to be. Server-owned game state, 12 anomaly types and automated Luau test fixtures.',
-    links: [
-      { label: 'Case study', href: '/roblox/nightmart/' },
-      { label: 'Play on Roblox', href: 'https://www.roblox.com/games/123840336518508' },
-    ],
-  },
-  {
     slug: 'mynexusai',
     name: 'MyNexusAI',
     kind: 'AI receptionist',

@@ -13,7 +13,7 @@ npm run build   # write dist/
 - `content/writing/*.html`: one file per post. Front matter (title, description, deck, date, category, read) then the body. Put `<!--sources-->` before the source list.
 - `lib/pages.mjs`: page templates. `lib/layout.mjs`: head, header, footer, JSON-LD.
 - `src/site.css`: all styles. Light and dark follow the system setting.
-- `public/`: copied into `dist/` as is (images, `resume.pdf`, the hand-written `/roblox/` pages).
+- `public/`: copied into `dist/` as is (images, `resume.pdf`).
 
 The build also writes `sitemap.xml`, `robots.txt`, `feed.xml` and `llms.txt`.
 

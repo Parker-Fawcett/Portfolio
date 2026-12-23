@@ -19,14 +19,9 @@ for (const p of pages) {
   writeFileSync(file, p.html)
 }
 
-// Static sections that keep their own hand-written pages in public/.
-const passthrough = [
-  { path: '/roblox/', lastmod: '2026-10-27', priority: '0.5' },
-  { path: '/roblox/nightmart/', lastmod: '2026-10-27', priority: '0.5' },
-]
 const sitemapImages = (e) => (e.images || [])
   .map(src => `<image:image><image:loc>${esc(src)}</image:loc></image:image>`).join('')
-const entries = [...pages.filter((p) => !p.skipSitemap), ...passthrough]
+const entries = pages.filter((p) => !p.skipSitemap)
 writeFileSync(
   join(OUT, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${entries
