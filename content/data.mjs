@@ -559,17 +559,17 @@ export const media = [
     note: 'Official coverage of my lightning talk, If Everyone Can Build, What Makes an Expert?',
   },
   {
-    date: '2026-10-26',
+    date: '2026-10-27',
     outlet: 'Salt Lake Business Journal',
     title: 'Herriman High student has learned AI by building it',
     href: 'https://saltlakebusinessjournal.com/article/herriman-high-student-has-learned-ai-by-building-it',
     note: 'Coverage of my enterprise engineering work and the products I run.',
   },
   {
-    date: '2026-10-24',
+    date: '2026-10-17',
     outlet: 'Herriman Journal',
     title: 'Herriman High student learns AI by building it',
-    href: 'https://www.herrimanjournal.com/2026/10/24/588540/herriman-high-student-learns-ai-by-building-it',
+    href: 'https://www.herrimanjournal.com/2026/10/17/587651/herriman-high-student-learns-ai-by-building-it',
     note: 'Profile of my early AI work, independent projects and Skora.',
   },
   {
@@ -580,10 +580,10 @@ export const media = [
     note: 'Coverage of Rebuild Dossier and the work on verifying agent rebuilds. This piece draws on the TechBuzz feature.',
   },
   {
-    date: '2026-10-04',
+    date: '2026-10-05',
     outlet: 'TechBuzz News',
     profile: true,
-    title: 'At 16, Parker Fawcett Is Building Software: Testing the Limits of AI Coding Agents',
+    title: 'At 16, Parker Fawcett Is Building Software—and Testing the Limits of AI Coding Agents',
     href: 'https://www.techbuzznews.com/at-16-parker-fawcett-is-building-software-and-testing-the-limits-of-ai-coding-agents/',
     note: 'A feature on my engineering work, the business and the software engineering research.',
   },
