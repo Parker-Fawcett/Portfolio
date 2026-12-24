@@ -19,7 +19,7 @@ read: 4
               <caption>Same routes, different behavior</caption>
               <thead><tr><th scope="col">Request or behavior</th><th scope="col">Original</th><th scope="col">Rebuild</th></tr></thead>
               <tbody>
-                <tr><th scope="row"><code>POST /users?name=ann&amp;age=30</code></th><td>Reads the query parameters</td><td>Requires a JSON body; rejects the original request</td></tr>
+                <tr><th scope="row"><code>POST /users?name=ann&amp;age=30</code></th><td>Reads the query parameters</td><td>Requires a JSON body and rejects the original request</td></tr>
                 <tr><th scope="row"><code>GET /users</code></th><td>Returns an object with a <code>userData</code> array loaded from a file</td><td>Returns a bare, initially empty array</td></tr>
                 <tr><th scope="row">Restart the process</th><td>User data persists in a JSON file</td><td>In-memory data disappears</td></tr>
                 <tr><th scope="row"><code>node index.js</code></th><td>Starts the server</td><td>Does not start a listener</td></tr>
@@ -43,7 +43,7 @@ read: 4
           <p>That is a better starting point for a rebuild, but it is not a complete compatibility guarantee. In this run, persistence and server startup also differed. Those behaviors live outside a single route handler and need their own checks. The extractor fix does not retroactively make the earlier all-green rebuild compatible, and the log does not report a new full rebuild of this app after the fix.</p>
           <p>This is one third-party app and one rebuild, not a failure rate. The useful lesson is narrower and concrete: if a generated test never sends a request that an existing client sends, its green result cannot certify that client will still work.</p>
 <!--sources-->
-<p>The chronological findings log records the cold run and request comparison, followed by the Express handler-extraction fix. The fix was verified at extraction time; this article does not claim a new rebuild of the same app was run afterward.</p>
+<p>The chronological findings log records the cold run and request comparison, followed by the Express handler-extraction fix. The fix was verified at extraction time. This article does not claim a new rebuild of the same app was run afterward.</p>
           <ul>
             <li><a href="https://github.com/Parker-Fawcett/rebuild-dossier/blob/main/docs/v0-findings.md#L5859-L5921">Original Express cold run and request comparison ↗</a></li>
             <li><a href="https://github.com/Parker-Fawcett/rebuild-dossier/blob/main/docs/v0-findings.md#L5960-L5977">Later handler-extraction fix ↗</a></li>

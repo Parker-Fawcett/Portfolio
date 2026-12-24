@@ -18,11 +18,11 @@ read: 4
               <tbody>
                 <tr><th scope="row">Original app</th><td>A person could add, edit, and delete todos through the interface.</td></tr>
                 <tr><th scope="row">Generated check</th><td>Three fixed strings had to appear in the rendered page.</td></tr>
-                <tr><th scope="row">Passing rebuild</th><td>The strings appeared in a static page; the list did not work.</td></tr>
+                <tr><th scope="row">Passing rebuild</th><td>The strings appeared in a static page. The list did not work.</td></tr>
               </tbody>
             </table>
           </div>
-          <p>The agent also built GET, POST, PUT, and DELETE endpoints. That API work did not connect the page to a usable list. It was a separate issue with the build order; the static page itself satisfied the narrow check. Both details matter when diagnosing the result.</p>
+          <p>The agent also built GET, POST, PUT, and DELETE endpoints. That API work did not connect the page to a usable list. It was a separate issue with the build order. The static page itself satisfied the narrow check. Both details matter when diagnosing the result.</p>
 
           <h2 id="mechanism">The missing unit was the user action</h2>
           <p>A text assertion is useful when the requirement is text. “Manage todos” is a sequence of state changes. To check that feature, I would drive the same sequence through the original and rebuilt interfaces:</p>

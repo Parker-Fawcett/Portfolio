@@ -7,10 +7,10 @@ export const site = {
   name: 'Parker Fawcett',
   mark: 'PF',
   email: 'Parkerscottfawcett@gmail.com',
-  tagline: 'AI engineer, researcher and founder',
+  tagline: 'AI Engineer, researcher and founder',
   description:
-    'Parker Fawcett is a part-time AI engineer at CHG Healthcare, an independent researcher whose paper was accepted to ICSE 2027, and the founder of Skora.',
-  resumePath: '/resume.pdf?v=5',
+    'Parker Fawcett is a part-time AI Engineer at CHG Healthcare, an independent researcher whose paper was accepted to ICSE 2027, and the founder of Skora.',
+  resumePath: '/resume.pdf?v=6',
   speakerProfile: 'https://sessionize.com/parker-fawcett/',
   ogImage: '/images/og.jpg?v=4',
   built: new Date().toISOString().slice(0, 10),
@@ -654,7 +654,7 @@ export const bios = {
   short:
     'Parker Fawcett is a high school student in Utah who works part-time as an AI Engineer at CHG Healthcare. He created [Rebuild Dossier](https://github.com/Parker-Fawcett/rebuild-dossier) to test AI-generated software and founded Skora, a platform for college counselors. His single-author paper was accepted to the Software Engineering in Practice track at ICSE 2027.',
   long: [
-    'Parker Fawcett is a 17-year-old AI engineer, independent software engineering researcher and founder based in Utah. He works part-time in Enterprise Data & AI at CHG Healthcare, where he builds agent infrastructure and the validation around it. He is the sole author of a paper accepted to the Software Engineering in Practice track of the 2027 IEEE/ACM International Conference on Software Engineering.',
+    'Parker Fawcett is a 17-year-old AI Engineer, independent software engineering researcher and founder based in Utah. He works part-time in Enterprise Data & AI at CHG Healthcare, where he builds agent infrastructure and the validation around it. He is the sole author of a paper accepted to the Software Engineering in Practice track of the 2027 IEEE/ACM International Conference on Software Engineering.',
     'His research asks how to tell whether a coding agent built the software it was asked to build. Rebuild Dossier is an open-source MCP server that extracts an existing app’s interface contracts and produces a test-backed spec for an agent to rebuild from. His 2026 arXiv preprint reports the successful and failed evaluations of that process. The accepted follow-up paper, *Shared Blind Spots in Co-Generated Specifications and Acceptance Tests for Agent Rebuilds*, studies 30 frozen rebuilds and shows how a specification and a test suite produced from the same source can miss the same requirements. A separate finance paper, *When AUC Survives but Portfolios Do Not*, is under review at the Journal of Financial Data Science.',
     'He founded Skora, a college admissions platform developed with feedback from counselor pilots, and runs other products under Fawcett Capital LLC. He founded Code Elevation, a youth coding competition sponsored by CHG Healthcare and Pluralsight. He served as a solution reviewer for MIT Solve’s 2027 Global Challenges, completed 15 application evaluations, and joined the Tsai CITY Mentor Network at Yale. He spoke at the University of Utah Student AI Symposium in November 2026 on how AI changes the way beginners become experts. He shared his path into engineering with Business Insider. The University of Utah, the Salt Lake Business Journal, TechBuzz News and Silicon Slopes have also covered his work.',
   ],
